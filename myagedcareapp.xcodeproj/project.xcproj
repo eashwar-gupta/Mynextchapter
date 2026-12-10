@@ -11,8 +11,21 @@
     ],
   },
   "files": [
-    { "kind": "folder", "path": "myagedcareapp", "target-membership": [ "myagedcareapp" ] },
     {
+      "kind": "folder",
+      "path": "myagedcareapp",
+      "target-membership": [
+        "myagedcareapp",
+      ],
+      "membership-exceptions": [
+        {
+          "target": "myagedcareapp",
+          "exclusions": [
+            "AFP_Team_3_ NOV2026 (Copy).pdf",
+          ],
+        },
+      ],
+    }, {
       "kind": "group",
       "name": "Products",
       "children": [
