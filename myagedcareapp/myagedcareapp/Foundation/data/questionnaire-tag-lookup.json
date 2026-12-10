@@ -1,0 +1,233 @@
+{
+  "_note": "Maps questionnaire answers to the existing 74 tags. Empty list = answer is kept but cannot score.",
+  "interests": [
+    {
+      "id": "gardening",
+      "label": "Gardening",
+      "tags": [
+        "gardens",
+        "communalVegetableGardens",
+        "sensoryGarden",
+        "courtyard"
+      ],
+      "excelValues": [
+        "Gardens",
+        "Communal vegetable gardens",
+        "Sensory garden",
+        "Courtyard"
+      ],
+      "homesWithAny": 221
+    },
+    {
+      "id": "familyConnection",
+      "label": "Family connection",
+      "tags": [],
+      "excelValues": [],
+      "homesWithAny": 0
+    },
+    {
+      "id": "faithSupport",
+      "label": "Faith support",
+      "tags": [
+        "chapel",
+        "faithCatholic",
+        "faithUnspecified",
+        "faithBaptist",
+        "faithUniting",
+        "faithAnglican",
+        "faithJewish",
+        "faithChristian",
+        "faithSeventhDayAdventist",
+        "faithSalvationArmy",
+        "faithIslamic",
+        "faithPresbyterian"
+      ],
+      "excelValues": [
+        "Chapel",
+        "Faith-based (Catholic)",
+        "Faith-based",
+        "Faith-based (Baptist)",
+        "Faith-based (Uniting)",
+        "Faith-based (Anglican)",
+        "Faith-based (Jewish)",
+        "Faith-based (Christian)",
+        "Faith-based (Seventh-day Adventist)",
+        "Faith-based (Salvation Army)",
+        "Faith-based (Islamic)",
+        "Faith-based (Presbyterian)"
+      ],
+      "homesWithAny": 138
+    },
+    {
+      "id": "music",
+      "label": "Music",
+      "tags": [
+        "musicTherapy"
+      ],
+      "excelValues": [
+        "Music therapy"
+      ],
+      "homesWithAny": 12
+    },
+    {
+      "id": "cafe",
+      "label": "Cafe",
+      "tags": [
+        "cafe"
+      ],
+      "excelValues": [
+        "Cafe"
+      ],
+      "homesWithAny": 128
+    },
+    {
+      "id": "library",
+      "label": "Library",
+      "tags": [
+        "library"
+      ],
+      "excelValues": [
+        "Library"
+      ],
+      "homesWithAny": 142
+    },
+    {
+      "id": "petTherapy",
+      "label": "Pet therapy",
+      "tags": [
+        "petTherapy",
+        "petFriendly"
+      ],
+      "excelValues": [
+        "Pet therapy",
+        "Pet friendly"
+      ],
+      "homesWithAny": 84
+    },
+    {
+      "id": "hairSalon",
+      "label": "Hair salon",
+      "tags": [
+        "hairSalon"
+      ],
+      "excelValues": [
+        "Hair salon"
+      ],
+      "homesWithAny": 225
+    },
+    {
+      "id": "bowlingGreen",
+      "label": "Bowling green",
+      "tags": [
+        "recreationalBowlingGreen"
+      ],
+      "excelValues": [
+        "Recreational bowling green"
+      ],
+      "homesWithAny": 18
+    },
+    {
+      "id": "artsAndCrafts",
+      "label": "Arts & crafts",
+      "tags": [
+        "artsAndCrafts"
+      ],
+      "excelValues": [
+        "Arts and crafts"
+      ],
+      "homesWithAny": 87
+    },
+    {
+      "id": "outings",
+      "label": "Outings",
+      "tags": [
+        "organisedOutingsAndActivities",
+        "communityBus"
+      ],
+      "excelValues": [
+        "Organised outings and activities",
+        "Community bus"
+      ],
+      "homesWithAny": 153
+    }
+  ],
+  "careNeeds": [
+    {
+      "id": "personalCare",
+      "label": "Personal care",
+      "subtitle": "Showering and dressing",
+      "tags": [],
+      "excelValues": [],
+      "homesWithAny": 0
+    },
+    {
+      "id": "medication",
+      "label": "Medication",
+      "subtitle": "Reminders and dosing",
+      "tags": [],
+      "excelValues": [],
+      "homesWithAny": 0
+    },
+    {
+      "id": "memorySupport",
+      "label": "Memory support",
+      "subtitle": "Dementia Unit",
+      "tags": [
+        "secureDementiaUnit"
+      ],
+      "excelValues": [
+        "Dementia Unit"
+      ],
+      "homesWithAny": 68
+    },
+    {
+      "id": "mobility",
+      "label": "Mobility",
+      "subtitle": "Walking and transfers",
+      "tags": [
+        "wheelchairAccessible",
+        "fullTransferSupport"
+      ],
+      "excelValues": [
+        "Wheelchair accessible",
+        "Full transfer support"
+      ],
+      "homesWithAny": 6
+    },
+    {
+      "id": "nursingCare",
+      "label": "Nursing Care",
+      "subtitle": "24/7 Registered Nurse",
+      "tags": [
+        "registeredNurse24x7"
+      ],
+      "excelValues": [
+        "24/7 Registered Nurse"
+      ],
+      "homesWithAny": 64
+    }
+  ],
+  "stayTypes": [
+    {
+      "id": "permanent",
+      "label": "Permanent",
+      "tag": "permanentResidentialCare",
+      "excelValue": "Permanent residential care",
+      "homes": 368
+    },
+    {
+      "id": "respite",
+      "label": "Respite",
+      "tag": "shortTermRespiteStay",
+      "excelValue": "Short-term respite stay",
+      "homes": 235
+    },
+    {
+      "id": "transition",
+      "label": "Transition",
+      "tag": "transitionCare",
+      "excelValue": "Transition care",
+      "homes": 0
+    }
+  ]
+}

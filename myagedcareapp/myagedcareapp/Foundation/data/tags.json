@@ -1,0 +1,532 @@
+{
+  "groups": [
+    {
+      "id": "typeOfStay",
+      "title": "Type of stay",
+      "tags": [
+        {
+          "id": "permanentResidentialCare",
+          "excelValue": "Permanent residential care",
+          "label": "Permanent residential care",
+          "homeCount": 368
+        },
+        {
+          "id": "shortTermRespiteStay",
+          "excelValue": "Short-term respite stay",
+          "label": "Short-term respite stay",
+          "homeCount": 235
+        },
+        {
+          "id": "transitionCare",
+          "excelValue": "Transition care",
+          "label": "Transition care",
+          "homeCount": 0
+        }
+      ]
+    },
+    {
+      "id": "careNeeds",
+      "title": "Care needs",
+      "tags": [
+        {
+          "id": "secureDementiaUnit",
+          "excelValue": "Dementia Unit",
+          "label": "Dementia Unit",
+          "homeCount": 68
+        },
+        {
+          "id": "wheelchairAccessible",
+          "excelValue": "Wheelchair accessible",
+          "label": "Wheelchair accessible",
+          "homeCount": 5
+        },
+        {
+          "id": "fullTransferSupport",
+          "excelValue": "Full transfer support",
+          "label": "Full transfer support",
+          "homeCount": 1
+        }
+      ]
+    },
+    {
+      "id": "clinicalSupport",
+      "title": "Clinical support",
+      "tags": [
+        {
+          "id": "palliativeEndOfLifeCare",
+          "excelValue": "Palliative / end-of-life care",
+          "label": "Palliative / end-of-life care",
+          "homeCount": 264
+        },
+        {
+          "id": "registeredNurse24x7",
+          "excelValue": "24/7 Registered Nurse",
+          "label": "24/7 Registered Nurse",
+          "homeCount": 64
+        },
+        {
+          "id": "woundOrPressureCare",
+          "excelValue": "Wound or pressure care",
+          "label": "Wound or pressure care",
+          "homeCount": 6
+        }
+      ]
+    },
+    {
+      "id": "roomType",
+      "title": "Room type",
+      "tags": [
+        {
+          "id": "singleRoomPrivateEnsuite",
+          "excelValue": "Single room with private ensuite",
+          "label": "Single room with private ensuite",
+          "homeCount": 199
+        },
+        {
+          "id": "coupleCompanionSuite",
+          "excelValue": "Couple / companion suite",
+          "label": "Couple / companion suite",
+          "homeCount": 64
+        },
+        {
+          "id": "sharedRoom",
+          "excelValue": "Shared room",
+          "label": "Shared room",
+          "homeCount": 28
+        },
+        {
+          "id": "singleRoomSharedBathroom",
+          "excelValue": "Single room with shared bathroom",
+          "label": "Single room with shared bathroom",
+          "homeCount": 15
+        }
+      ]
+    },
+    {
+      "id": "funding",
+      "title": "Funding",
+      "tags": [
+        {
+          "id": "governmentFunded",
+          "excelValue": "Government-funded",
+          "label": "Government-funded",
+          "homeCount": 368
+        },
+        {
+          "id": "selfFundedPrivate",
+          "excelValue": "Self-funded / private",
+          "label": "Self-funded / private",
+          "homeCount": 4
+        }
+      ]
+    },
+    {
+      "id": "wellnessAndGrooming",
+      "title": "Wellness and grooming",
+      "tags": [
+        {
+          "id": "hairSalon",
+          "excelValue": "Hair salon",
+          "label": "Hair salon",
+          "homeCount": 225
+        },
+        {
+          "id": "physiotherapy",
+          "excelValue": "Physiotherapy",
+          "label": "Physiotherapy",
+          "homeCount": 100
+        },
+        {
+          "id": "beautyClinic",
+          "excelValue": "Beauty Clinic",
+          "label": "Beauty clinic",
+          "homeCount": 79
+        },
+        {
+          "id": "gym",
+          "excelValue": "Gym",
+          "label": "Gym",
+          "homeCount": 38
+        },
+        {
+          "id": "musicTherapy",
+          "excelValue": "Music therapy",
+          "label": "Music therapy",
+          "homeCount": 12
+        },
+        {
+          "id": "indoorSpaPool",
+          "excelValue": "Indoor spa pool",
+          "label": "Indoor spa pool",
+          "homeCount": 8
+        },
+        {
+          "id": "indoorSwimmingPool",
+          "excelValue": "Indoor swimming pool",
+          "label": "Indoor swimming pool",
+          "homeCount": 7
+        },
+        {
+          "id": "swimmingPool",
+          "excelValue": "Swimming pool",
+          "label": "Swimming pool",
+          "homeCount": 2
+        },
+        {
+          "id": "hydrotherapyPool",
+          "excelValue": "Hydrotherapy pool",
+          "label": "Hydrotherapy pool",
+          "homeCount": 1
+        }
+      ]
+    },
+    {
+      "id": "socialAndDining",
+      "title": "Social and dining",
+      "tags": [
+        {
+          "id": "cafe",
+          "excelValue": "Cafe",
+          "label": "Cafe",
+          "homeCount": 128
+        },
+        {
+          "id": "residentLounge",
+          "excelValue": "Resident lounge",
+          "label": "Resident lounge",
+          "homeCount": 106
+        },
+        {
+          "id": "privateDiningRoom",
+          "excelValue": "Private dining room",
+          "label": "Private dining room",
+          "homeCount": 104
+        },
+        {
+          "id": "barbecueFacilities",
+          "excelValue": "Barbecue facilities",
+          "label": "Barbecue facilities",
+          "homeCount": 89
+        },
+        {
+          "id": "movieTheatre",
+          "excelValue": "Movie theatre",
+          "label": "Movie theatre",
+          "homeCount": 34
+        },
+        {
+          "id": "billiards",
+          "excelValue": "Billiards",
+          "label": "Billiards",
+          "homeCount": 26
+        },
+        {
+          "id": "onSiteShop",
+          "excelValue": "On-site shop",
+          "label": "On-site shop",
+          "homeCount": 13
+        },
+        {
+          "id": "residentBar",
+          "excelValue": "Resident bar",
+          "label": "Resident bar",
+          "homeCount": 2
+        }
+      ]
+    },
+    {
+      "id": "outdoorsAndHobbies",
+      "title": "Outdoors and hobbies",
+      "tags": [
+        {
+          "id": "courtyard",
+          "excelValue": "Courtyard",
+          "label": "Courtyard",
+          "homeCount": 187
+        },
+        {
+          "id": "gardens",
+          "excelValue": "Gardens",
+          "label": "Gardens",
+          "homeCount": 144
+        },
+        {
+          "id": "library",
+          "excelValue": "Library",
+          "label": "Library",
+          "homeCount": 142
+        },
+        {
+          "id": "chapel",
+          "excelValue": "Chapel",
+          "label": "Chapel",
+          "homeCount": 85
+        },
+        {
+          "id": "artsAndCrafts",
+          "excelValue": "Arts and crafts",
+          "label": "Arts and crafts",
+          "homeCount": 87
+        },
+        {
+          "id": "activityRooms",
+          "excelValue": "Activity rooms",
+          "label": "Activity rooms",
+          "homeCount": 48
+        },
+        {
+          "id": "communalVegetableGardens",
+          "excelValue": "Communal vegetable gardens",
+          "label": "Communal vegetable gardens",
+          "homeCount": 21
+        },
+        {
+          "id": "recreationalBowlingGreen",
+          "excelValue": "Recreational bowling green",
+          "label": "Bowling green",
+          "homeCount": 18
+        },
+        {
+          "id": "mensShed",
+          "excelValue": "Men's shed",
+          "label": "Men's shed",
+          "homeCount": 15
+        },
+        {
+          "id": "sensoryGarden",
+          "excelValue": "Sensory garden",
+          "label": "Sensory garden",
+          "homeCount": 13
+        },
+        {
+          "id": "rooftopTerrace",
+          "excelValue": "Rooftop terrace",
+          "label": "Rooftop terrace",
+          "homeCount": 7
+        },
+        {
+          "id": "residentWorkshop",
+          "excelValue": "Resident workshop",
+          "label": "Resident workshop",
+          "homeCount": 7
+        },
+        {
+          "id": "terraceGreen",
+          "excelValue": "Terrace green",
+          "label": "Terrace green",
+          "homeCount": 1
+        }
+      ]
+    },
+    {
+      "id": "programsAndConnection",
+      "title": "Programs and connection",
+      "tags": [
+        {
+          "id": "lifestyleProgram",
+          "excelValue": "Lifestyle program",
+          "label": "Lifestyle program",
+          "homeCount": 214
+        },
+        {
+          "id": "organisedOutingsAndActivities",
+          "excelValue": "Organised outings and activities",
+          "label": "Outings and activities",
+          "homeCount": 150
+        },
+        {
+          "id": "petFriendly",
+          "excelValue": "Pet friendly",
+          "label": "Pet friendly",
+          "homeCount": 65
+        },
+        {
+          "id": "petTherapy",
+          "excelValue": "Pet therapy",
+          "label": "Pet therapy",
+          "homeCount": 28
+        },
+        {
+          "id": "communityBus",
+          "excelValue": "Community bus",
+          "label": "Community bus",
+          "homeCount": 11
+        },
+        {
+          "id": "digitalCommunicationsPlatform",
+          "excelValue": "Digital communications platform",
+          "label": "Digital family updates",
+          "homeCount": 7
+        }
+      ]
+    },
+    {
+      "id": "languages",
+      "title": "Languages",
+      "tags": [
+        {
+          "id": "languageMandarinCantonese",
+          "excelValue": "Language: Mandarin / Cantonese",
+          "label": "Mandarin / Cantonese",
+          "homeCount": 2
+        },
+        {
+          "id": "languageVietnamese",
+          "excelValue": "Language: Vietnamese",
+          "label": "Vietnamese",
+          "homeCount": 1
+        },
+        {
+          "id": "languageAuslan",
+          "excelValue": "Language: Auslan",
+          "label": "Auslan",
+          "homeCount": 0
+        }
+      ]
+    },
+    {
+      "id": "communities",
+      "title": "Communities",
+      "tags": [
+        {
+          "id": "lgbtiInclusive",
+          "excelValue": "LGBTI-inclusive",
+          "label": "LGBTI-inclusive",
+          "homeCount": 19
+        },
+        {
+          "id": "veterans",
+          "excelValue": "Veterans",
+          "label": "Veterans",
+          "homeCount": 14
+        },
+        {
+          "id": "cald",
+          "excelValue": "CALD",
+          "label": "Culturally and linguistically diverse",
+          "homeCount": 3
+        },
+        {
+          "id": "aboriginalAndTorresStraitIslander",
+          "excelValue": "Aboriginal and Torres Strait Islander",
+          "label": "Aboriginal and Torres Strait Islander",
+          "homeCount": 0
+        }
+      ]
+    },
+    {
+      "id": "faithBased",
+      "title": "Faith-based",
+      "tags": [
+        {
+          "id": "faithCatholic",
+          "excelValue": "Faith-based (Catholic)",
+          "label": "Catholic",
+          "homeCount": 51
+        },
+        {
+          "id": "faithUnspecified",
+          "excelValue": "Faith-based",
+          "label": "Faith-based",
+          "homeCount": 8
+        },
+        {
+          "id": "faithBaptist",
+          "excelValue": "Faith-based (Baptist)",
+          "label": "Baptist",
+          "homeCount": 13
+        },
+        {
+          "id": "faithUniting",
+          "excelValue": "Faith-based (Uniting)",
+          "label": "Uniting",
+          "homeCount": 12
+        },
+        {
+          "id": "faithAnglican",
+          "excelValue": "Faith-based (Anglican)",
+          "label": "Anglican",
+          "homeCount": 9
+        },
+        {
+          "id": "faithJewish",
+          "excelValue": "Faith-based (Jewish)",
+          "label": "Jewish",
+          "homeCount": 3
+        },
+        {
+          "id": "faithChristian",
+          "excelValue": "Faith-based (Christian)",
+          "label": "Christian",
+          "homeCount": 3
+        },
+        {
+          "id": "faithSeventhDayAdventist",
+          "excelValue": "Faith-based (Seventh-day Adventist)",
+          "label": "Seventh-day Adventist",
+          "homeCount": 0
+        },
+        {
+          "id": "faithSalvationArmy",
+          "excelValue": "Faith-based (Salvation Army)",
+          "label": "Salvation Army",
+          "homeCount": 0
+        },
+        {
+          "id": "faithIslamic",
+          "excelValue": "Faith-based (Islamic)",
+          "label": "Islamic",
+          "homeCount": 0
+        },
+        {
+          "id": "faithPresbyterian",
+          "excelValue": "Faith-based (Presbyterian)",
+          "label": "Presbyterian",
+          "homeCount": 1
+        }
+      ]
+    },
+    {
+      "id": "starRating",
+      "title": "Star rating",
+      "tags": [
+        {
+          "id": "stars5",
+          "excelValue": "5 Stars",
+          "label": "5 stars",
+          "homeCount": 9
+        },
+        {
+          "id": "stars4",
+          "excelValue": "4 Stars",
+          "label": "4 stars",
+          "homeCount": 234
+        },
+        {
+          "id": "stars3",
+          "excelValue": "3 Stars",
+          "label": "3 stars",
+          "homeCount": 124
+        },
+        {
+          "id": "stars2",
+          "excelValue": "2 Stars",
+          "label": "2 stars",
+          "homeCount": 1
+        }
+      ]
+    },
+    {
+      "id": "compliance",
+      "title": "Compliance",
+      "tags": [
+        {
+          "id": "noCurrentComplianceNotices",
+          "excelValue": "No current compliance notices",
+          "label": "No current compliance notices",
+          "homeCount": 368
+        }
+      ]
+    }
+  ]
+}

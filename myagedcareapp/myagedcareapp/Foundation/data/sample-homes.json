@@ -1,0 +1,107 @@
+{
+  "_note": "Real rows from the Excel (values unchanged) plus local photoFileNames under HomePhotos/ as 01.jpg–40.jpg (40 photos, reused across homes). 'display' blocks show app-side title-casing only; the Excel stays ALL CAPS.",
+  "homes": [
+    {
+      "id": "ARCH-03300",
+      "name": "Mercy Place East Melbourne",
+      "providerName": "Mercy Aged and Community Care Ltd",
+      "programType": "residentialCare",
+      "starRating": 4,
+      "phone": "(03) 9413 1777",
+      "website": "https://residential-care.mercyhealth.com.au/homes/aged-care-homes/mercy-place-east-melbourne/",
+      "about": null,
+      "address": {
+        "line1": "22 Verona LANE",
+        "suburb": "EAST MELBOURNE",
+        "state": "VIC",
+        "postcode": "3002"
+      },
+      "coordinate": {
+        "latitude": -37.81238564,
+        "longitude": 144.98417315
+      },
+      "photoFileNames": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg"
+      ],
+      "tags": [
+        "Library",
+        "Hair salon",
+        "Beauty Clinic",
+        "Organised outings and activities",
+        "Chapel",
+        "Pet therapy",
+        "Gardens",
+        "Courtyard",
+        "Rooftop terrace",
+        "Private dining room",
+        "Lifestyle program",
+        "Physiotherapy",
+        "Activity rooms",
+        "Permanent residential care",
+        "Short-term respite stay",
+        "Palliative / end-of-life care",
+        "Government-funded",
+        "Faith-based (Catholic)"
+      ],
+      "display": {
+        "addressLine": "22 Verona Lane, East Melbourne VIC 3002",
+        "suburbLine": "East Melbourne VIC 3002"
+      }
+    },
+    {
+      "id": "ARCH-04502",
+      "name": "Coppin Centre",
+      "providerName": "Royal Freemasons Ltd",
+      "programType": "residentialCare",
+      "starRating": 4,
+      "phone": "1300 176 925",
+      "website": "https://www.royalfreemasons.org.au/residential-aged-care/coppin-centre/",
+      "about": "From practical to luxurious, Coppin Lodge includes 119 single, private and modern rooms, all with stunning and spacious ensuites and gorgeous garden views.",
+      "address": {
+        "line1": "45 Moubray STREET",
+        "suburb": "MELBOURNE",
+        "state": "VIC",
+        "postcode": "3004"
+      },
+      "coordinate": {
+        "latitude": -37.84768485,
+        "longitude": 144.984464309999
+      },
+      "photoFileNames": [
+        "13.jpg",
+        "14.jpg",
+        "15.jpg",
+        "16.jpg",
+        "17.jpg",
+        "18.jpg"
+      ],
+      "tags": [
+        "Barbecue facilities",
+        "Library",
+        "Hair salon",
+        "Cafe",
+        "Movie theatre",
+        "Gardens",
+        "Courtyard",
+        "Private dining room",
+        "Lifestyle program",
+        "Permanent residential care",
+        "Short-term respite stay",
+        "Dementia Unit",
+        "Wheelchair accessible",
+        "Palliative / end-of-life care",
+        "Single room with private ensuite",
+        "Government-funded"
+      ],
+      "display": {
+        "addressLine": "45 Moubray Street, Melbourne VIC 3004",
+        "suburbLine": "Melbourne VIC 3004"
+      }
+    }
+  ]
+}
